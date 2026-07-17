@@ -1,7 +1,5 @@
 # Analisis Jejaring Produk Amazon Co-Purchase Network
 
-> Tugas Besar Analisis Jejaring Sosial — Program Studi Informatika, Universitas Telkom 2026
-
 Penelitian ini menyajikan analisis jejaring sosial komprehensif pada dataset **Amazon0505** dari Stanford Network Analysis Project (SNAP). Pipeline mencakup analisis topologi, sentralitas, deteksi komunitas, simulasi viral marketing, dan analisis robustness jaringan.
 
 ---
